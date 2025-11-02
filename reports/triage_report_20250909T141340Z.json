@@ -1,0 +1,2036 @@
+{
+  "timestamp_utc": "2025-09-09T14:13:40.529467Z",
+  "source_path": "C:\\forensic-triage\\data\\sample_artifacts",
+  "artifact_count": 1,
+  "nlp": [
+    {
+      "path": "C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt",
+      "combined_score": 0.04844263977259686,
+      "tfidf_score": 0.0692037711037098,
+      "semantic_score": null
+    }
+  ],
+  "timeline_clusters_count": 3,
+  "timeline_clusters": [
+    {
+      "cluster_id": -1,
+      "events": [
+        {
+          "timestamp": 1730608320,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730628060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730634960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730652480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730674080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730687160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730709480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730720700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730738400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730763480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730775180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730800200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730812500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730832360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730844120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730850600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730871360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730891160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730910000,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730926740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730944380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730954940,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730961600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730982540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730990220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731005040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731012900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731021600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731043740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731058380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731064800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731070560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731093060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731107700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731120120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731143100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731160800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731183840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731208320,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731221220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731242280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731257880,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731269940,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731283440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731298500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731309360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731319260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731330480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731340440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731358020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731377520,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731390540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731397620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731420360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731442860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731456720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731465900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731487740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731496260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731506700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731524460,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731542340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731548400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731559920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731565860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731585120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731588840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731607200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731623340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731633780,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731643920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731662280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731687240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731704340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731722280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731734520,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731744180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731761160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731784380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731795900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731813840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731817980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731824820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731835440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731853200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731869520,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731887760,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731892800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731899940,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731919560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731936000,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731957840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731976320,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1731981180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732004340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732029060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732048200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732061340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732075680,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732097700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732115820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732134780,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732147320,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732156860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732170360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732192920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732211400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732220100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732233960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732244460,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732252260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732260180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732272960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732286280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732310580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732334040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732349700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732374120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732387800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732407480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732424340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732443180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732463880,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732473240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732481700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732493340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732508220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732515060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732529160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732534860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732545420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732550820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732561200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732578720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732600260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732619280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732624080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732639620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732661880,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732682100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732705500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732713960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732737120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732760400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732767900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732776900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732793640,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732806240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732820400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732830240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732840080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732854120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732866660,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732883820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732903140,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732922100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732926900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732942980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732955280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732966320,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732978560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733002620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733006820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733030700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733055360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733077440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733083200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733103780,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733118180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733125680,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733138940,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733150220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733162220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733170980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733184120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733192040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733208480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733233260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733245620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733261520,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733275860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733285820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733306880,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733317380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733321040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733345580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733360340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733367840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733389020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733412180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733417820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733439180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733453760,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733463060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733473080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733482260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733500740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733504400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733511420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733520420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733525580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733537160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733545740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733557080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733575500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733592060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733614800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733623500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733631240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733647500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733669880,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733685960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733708580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733723400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733744700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733759520,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733768100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733787480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733808720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733814660,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733833560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733844060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733862360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733875200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733892480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733915580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733921760,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733939040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733957940,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733970900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1733994720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734003420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734009720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734027540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734031380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734051060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734055740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734077040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734090900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734105540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734120540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734131700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734156300,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734163020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734181320,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734194400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734206400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734218640,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734231240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734253020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734272400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734279000,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734291420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734295440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734313020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734328680,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734348540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734369300,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734390780,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734400320,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734414060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734437460,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734451440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734464100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734481920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734485640,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734510360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734523980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734540840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734546300,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734562080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734586140,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734594600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734604440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734610800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734619920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734640020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734645600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734659460,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734667860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734692940,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734714240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734735120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734757620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734772680,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734795840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734815100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734826080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734841380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734863700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734870240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734891840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734899580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734903840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734924600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734933780,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734953160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734960120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734981540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1734987480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735003800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735022700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735029480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735033620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735053060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735076580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735092720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735101960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735108920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735124880,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735135020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735149240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735170420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735183440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735200180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735214700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735231260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735242600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735259040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735267020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735287840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735312080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735336740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735347900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735353600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735371360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735382100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735400520,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735421820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735444080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735447860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735465920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735485120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735506180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735512840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735531380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735555920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735563000,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735576680,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735586340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735596300,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735621440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735629300,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735634700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735643520,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735659660,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735676640,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735686840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735699440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735713360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735727040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735732200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735755420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735760160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735781340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735793760,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735797600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735837440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735858020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735870260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735880580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735900140,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735908660,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735922220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735940280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735964040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735979160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735986960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736003940,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736018580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736033820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736043960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736049900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736068800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736075280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736089380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736096580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736112360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736135280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736154840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736169480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736193420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736212860,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736232240,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736256000,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736271420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736281620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736298060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736303160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736316960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736323260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736339700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736350980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736373420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736398020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736407440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736427420,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736438400,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736449200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736473980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736498820,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736508060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736517180,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736528280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736536500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736544960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736560200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736574300,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736590620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736614740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736619840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736640600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736649960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736673720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736696580,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736710260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736732760,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736755980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736763780,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736773620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736781600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736802480,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736820960,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736833980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736840280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736860440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736873160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736878680,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736902200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736911800,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736921220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736945100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736951700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736964540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736977080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1736989440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737012120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737025200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737044100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737057660,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737061560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737073680,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737091920,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737105720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737125040,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737139500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737152340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737171540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737178080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737184380,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737188220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737208740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737229440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737235080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737247560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737264720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737280200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737287220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737300060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737304200,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737308880,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737333720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737353760,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737371280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737386700,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737408000,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737412500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737433560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737449100,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737460440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737469260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737480720,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737484440,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737499620,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737507600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737518160,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737522120,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737527280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737542340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737547260,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737559980,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737564540,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737576900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737585060,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737592080,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737606780,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737630300,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737644220,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737650280,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737670020,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737684840,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737697140,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737713640,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737717600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737727560,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1737749460,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        }
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "events": [
+        {
+          "timestamp": 1732318740,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1732322340,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "events": [
+        {
+          "timestamp": 1735815900,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1735819500,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        }
+      ]
+    }
+  ],
+  "memory_scan": [],
+  "anomaly": {
+    "score": 0.0,
+    "anomaly": false
+  }
+}

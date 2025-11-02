@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+numpy
+joblib
+python-magic
+tqdm
+# OPTIONAL (heavy): sentence-transformers
+# OPTIONAL (requires Windows build tools): yara-python

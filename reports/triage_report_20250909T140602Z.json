@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2025-09-09T14:06:02.948762Z",
+  "source_path": "C:\\forensic-triage\\data\\sample_artifacts",
+  "artifact_count": 1,
+  "nlp": [
+    {
+      "path": "C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt",
+      "combined_score": 0.17146428199482253,
+      "tfidf_score": 0.2449489742783179,
+      "semantic_score": null
+    }
+  ],
+  "timeline_clusters_count": 2,
+  "timeline_clusters": [
+    {
+      "cluster_id": 0,
+      "events": [
+        {
+          "timestamp": 1730436322,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730436360,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730436600,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "events": [
+        {
+          "timestamp": 1730601000,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        },
+        {
+          "timestamp": 1730601312,
+          "description": "text event in C:\\forensic-triage\\data\\sample_artifacts\\example_log.txt"
+        }
+      ]
+    }
+  ],
+  "memory_scan": [],
+  "anomaly": {
+    "score": 0.0,
+    "anomaly": false
+  }
+}
